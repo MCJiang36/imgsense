@@ -1,0 +1,20 @@
+# Build output
+imgsense.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exe
+
+# CMake / IDE
+build/
+cmake-build-*/
+out/
+.vs/
+CMakeCache.txt
+CMakeFiles/
+
+# Editor and OS clutter
+*.swp
+.DS_Store
+Thumbs.db
